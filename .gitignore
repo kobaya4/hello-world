@@ -1,0 +1,8 @@
+# コメント・空行は無視される
+*.log
+.env
+#:node_modules/
+#dist/
+
+# 例外（否定）
+!important.log
